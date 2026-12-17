@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#1b2030"/>
+  <g stroke="#5eead4" stroke-width="10" stroke-linecap="round">
+    <path d="M170 160v40M210 130v100M250 95v170M290 140v80M330 70v220M370 125v110M410 100v160M450 150v60M490 170v20"/>
+  </g>
+  <text x="320" y="350" text-anchor="middle" font-family="Consolas, monospace" font-size="42" font-weight="bold" letter-spacing="14" fill="#facc15">FAUST</text>
+</svg>

@@ -52,6 +52,24 @@
                 </div>
             </article>
             <article class="project_card" data-cats="ai">
+                <img class="proj_media" src="./images/projectfaust.svg" alt="FAUST voice waveform illustration">
+                <div class="project_body">
+                    <h2>FAUST – Local Voice Assistant</h2>
+                    <div class="card_tags"><span class="tag">Python</span><span class="tag">Llama 3.1</span><span class="tag">Whisper</span><span class="tag">Ollama</span></div>
+                    <p>An always-on voice assistant that needs no wake word. FAUST listens continuously and uses a local language model to judge whether I’m actually talking to her, so she stays quiet when I mention her in passing, talk to someone else or mutter at a game. I built the full pipeline, from speech detection and transcription through to in-character replies, optional web look-ups and streamed text-to-speech, with conversations processed locally on my GPU.</p>
+                    <div class="project_links"><a href="https://github.com/JamYeet/FAUST" target="_blank" rel="noopener">GitHub Repository</a></div>
+                </div>
+            </article>
+            <article class="project_card" data-cats="ai">
+                <img class="proj_media" src="./images/projectavsync.svg" alt="Offset audio and video signals illustration">
+                <div class="project_body">
+                    <h2>AV Sync Checker</h2>
+                    <div class="card_tags"><span class="tag">Python</span><span class="tag">SyncNet</span><span class="tag">MediaPipe</span><span class="tag">FFmpeg</span></div>
+                    <p>A tool that measures how far a video’s audio is out of sync with the speaker’s lips. It crops the speaker’s face, uses SyncNet to compare lip movements against the audio at different time shifts, and returns the offset with a verdict of in sync, out of sync or uncertain. Tested on 180 cases from the GRID corpus, it detected the offset to within one frame (±40 ms) every time. It runs from the command line or as a web demo.</p>
+                    <div class="project_links"><a href="https://github.com/JamYeet/av-sync-checker" target="_blank" rel="noopener">GitHub Repository</a></div>
+                </div>
+            </article>
+            <article class="project_card" data-cats="ai">
                 <img class="proj_media" src="./images/projectvisnet.png" alt="VisNet Screenshot">
                 <div class="project_body">
                     <h2>VisNet – Lip Reading CNN Platform</h2>
