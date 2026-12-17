@@ -4,10 +4,10 @@ This repository contains the source code for my personal portfolio website, live
 
 ## Features
 - **Responsive Design:** Optimised for both desktop and mobile devices, with a dark theme and a light game-HUD flavour.
-- **Home Page:** An introduction to who I am, quick links to my projects, resume and GitHub, and a featured projects row (the Stealth Guard AI card plays its demo on hover).
+- **Home Page:** An introduction to who I am, quick links to my projects and GitHub, and a featured projects row (the Stealth Guard AI card plays its demo on hover).
 - **About Me Page:** My background, skills and interests, an Honours research summary, and a timeline of what I'm working on.
 - **Projects Page:** A card grid of my projects with tech tags, descriptions, demo video, and links to GitHub repositories and live demos. Cards can be filtered by category (AI, Games, Web).
-- **Contact Page:** Email (with a copy button), GitHub and a downloadable resume.
+- **Contact Page:** Email (with a copy button) and GitHub.
 
 ## Technologies Used
 - **HTML:** For the structure of the website.
@@ -21,7 +21,6 @@ This repository contains the source code for my personal portfolio website, live
 - **projects.html:** The projects page with category filters.
 - **contact.html:** The contact page.
 - **style.css:** Contains all the styles for the website.
-- **Resume.pdf:** My resume, linked from the home and contact pages.
 - **images/:** Directory containing the images and demo video used on the website, plus the favicon and social preview image.
 
 ## Contact
